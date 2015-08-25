@@ -1,1 +1,3 @@
-Welcome to the lw1-gitlab wiki!
+## 24, Apr. 2014
+
+- Gitlab 6.7
