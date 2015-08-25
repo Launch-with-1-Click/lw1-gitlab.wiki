@@ -27,9 +27,9 @@ each Stack, so you can have everything up and running in just a few clicks.
 
 <li>Amazon Linux 2013.09</li>
 <li>ruby 2.0.0-p247</li>
-<li>MySQL 5.5.34</li>
-<li>Nginx 1.4.3</li>
-<li>GitLab 6.6.5</li>
+<li>MySQL 5.5.x</li>
+<li>Nginx 1.4.x</li>
+<li>GitLab 6.7</li>
 
 <h2>4. DEFAULT USERNAMES AND PASSWORDS</h2>
 
